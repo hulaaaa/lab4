@@ -1,0 +1,9 @@
+bin/
+obj/
+orderflow.db
+orderflow.db-shm
+orderflow.db-wal
+data/
+inbox/
+*.user
+.vs/
